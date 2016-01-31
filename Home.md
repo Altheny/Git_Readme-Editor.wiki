@@ -13,7 +13,7 @@ Dwie spacje = nowa linia.
 <h2>dfdfdf</h2>
 ```
 ```html
-<h2>dd</h2>
+<h2>
 ```
 
 
