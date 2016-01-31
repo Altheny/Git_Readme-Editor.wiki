@@ -1,5 +1,8 @@
 Welcome to the Git_Readme-Editor wiki!  
-`code`
+Dwie spacje = nowa linia.  
+
+`## Odpowiednik <h2>`  
+## Odpowiednik <h2>
 
 
 
