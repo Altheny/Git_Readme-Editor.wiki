@@ -12,7 +12,7 @@ Dwie spacje = nowa linia.
 ```javascript
 <h2>dfdfdf</h2>
 ```
-```html<h2>```
+```html <h2>```
 
 
 
