@@ -9,9 +9,20 @@ Dwie spacje = nowa linia.
 `**Dwie gwiazdki**`  
 **Dwie gwiazdki**
 ***
+`
 ```javascript
-<h2>dfdfdf</h2>
+var = 'trala lala';
 ```
+`
+
+```javascript
+var = 'trala lala';
+```
+
+***
+`[Link do Google](https://www.google.com)`
+[Link do Google](https://www.google.com)
+***
 
 
 
