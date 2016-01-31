@@ -34,4 +34,5 @@ To jest link do Google [zmienna]
 ***
 | Tabela |  Nazwa |
 |-----|-----|
+|Cos tam| kolejne cos tam|
 
