@@ -9,11 +9,11 @@ Dwie spacje = nowa linia.
 `**Dwie gwiazdki**`  
 **Dwie gwiazdki**
 ***
-`  
+<pre>  
 ```javascript
 var = 'trala lala';
 ```  
-`
+</pre>
 
 
 ```javascript
