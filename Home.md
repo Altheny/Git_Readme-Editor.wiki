@@ -32,7 +32,7 @@ To jest link do Google [zmienna]
 `![alt text](https://cloud.githubusercontent.com/assets/16973569/12705574/7144be1c-c874-11e5-82f0-463166934645.png "Sample Logo")`  
 ![alt text](https://cloud.githubusercontent.com/assets/16973569/12705574/7144be1c-c874-11e5-82f0-463166934645.png "Sample Logo")
 ***
-| Tabela |  Nazwa |
-|-----|-----|
+| Tabela |  Nazwa | Na lewo | Na prawo | po srodku |
+|-----|-----      |--       |----      |-----------|
 |Cos tam| kolejne cos tam|
 
