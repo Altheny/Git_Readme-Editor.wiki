@@ -35,4 +35,9 @@ To jest link do Google [zmienna]
 | Tabela |  Nazwa | Na lewo | Na prawo | po srodku |  
 |--------|--------|:--------|---------:|:----------:|  
 |Cos tam| kolejne cos tam|12|11|33|
+***
+
+`> Blok kodu`
+> Blok kodu
+***
 
