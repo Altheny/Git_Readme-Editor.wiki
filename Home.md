@@ -4,7 +4,8 @@ Welcome to the Git_Readme-Editor wiki!
 Dwie spacje = nowa linia.  
 ***
 `## Odpowiednik <h2>`   
-## Odpowiednik```html
+## Odpowiednik 
+```html
 <h2>
 ```
 ***
