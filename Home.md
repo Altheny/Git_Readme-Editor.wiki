@@ -21,13 +21,12 @@ var = 'trala lala';
 `[Link do Google](https://www.google.com)`  
 [Link do Google](https://www.google.com)
 ***
-<pre>
-To jest link do Google [zmienna]  
-[zmienna]: (https://www.google.com) 
-</pre>
 
-To jest link do Google [zmienna]  
-[zmienna]: (https://www.google.com) 
+`To jest link do Google [zmienna]`  
+`[zmienna]: (https://www.google.com)`
+
+
+
 ***
 
 
