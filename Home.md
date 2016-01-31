@@ -13,7 +13,7 @@ Dwie spacje = nowa linia.
 var s = "JavaScript syntax highlighting";
 alert(s);
 ```
-```php
+```html
 var s = "JavaScript syntax highlighting";
 alert(s);
 ```
