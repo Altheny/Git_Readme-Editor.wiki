@@ -10,12 +10,10 @@ Dwie spacje = nowa linia.
 **Dwie gwiazdki**
 ***
 ```javascript
-var s = "JavaScript syntax highlighting";
-alert(s);
+<h2>dfdfdf</h2>
 ```
 ```html
-var s = "JavaScript syntax highlighting";
-alert(s);
+<h2>dd</h2>
 ```
 
 
