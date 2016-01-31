@@ -9,6 +9,14 @@ Dwie spacje = nowa linia.
 `**Dwie gwiazdki**`  
 **Dwie gwiazdki**
 ***
+```javascript
+var s = "JavaScript syntax highlighting";
+alert(s);
+```
+```php
+var s = "JavaScript syntax highlighting";
+alert(s);
+```
 
 
 
