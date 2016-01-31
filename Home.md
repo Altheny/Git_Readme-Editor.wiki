@@ -25,10 +25,10 @@ var = 'trala lala';
 `To jest link do Google [zmienna]`  
 `[zmienna]: (https://www.google.com)`
 
-
-
 ***
 
 
+To jest link do Google [zmienna] 
+[zmienna]: (https://www.google.com)
 
 
